@@ -126,4 +126,4 @@ Modes: `balanced`, `precision`, `recall`.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MIT](https://github.com/Stef4678/SingleFile-HTML-to-Markdown/blob/main/LICENSE) Copyright (c) 2026 Kerekes Stefan
