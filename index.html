@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SingleFile HTML to Markdown</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div>
+      <h1>SingleFile HTML to Markdown</h1>
+      <p class="subtitle">Extract selected SingleFile archives with a local Python helper (Trafilatura) and export clean Markdown.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="settingsHeading">
+      <h2 id="settingsHeading">Settings</h2>
+
+      <div class="field">
+        <label for="pythonPathInput">Python executable</label>
+        <div class="row">
+          <input id="pythonPathInput" type="text" value="python" spellcheck="false"
+                 placeholder="python">
+          <button id="testPythonBtn" type="button" class="btn">Check Python &amp; Trafilatura</button>
+        </div>
+        <div id="pythonStatus" class="python-status" role="status">Not checked yet. Run “Check Python &amp; Trafilatura” after installing with: pip install trafilatura</div>
+        <p id="scriptPathHint" class="hint">Looking for extract.py…</p>
+      </div>
+
+      <div class="field">
+        <label for="outputDirInput">Output folder</label>
+        <div class="row">
+          <input id="outputDirInput" type="text" readonly placeholder="No folder chosen yet">
+          <button id="browseBtn" type="button" class="btn">Browse…</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="field">
+          <label for="modeSelect">Extraction mode</label>
+          <select id="modeSelect">
+            <option value="balanced">Balanced (recommended)</option>
+            <option value="precision">Precision — cleaner, may drop content</option>
+            <option value="recall">Recall — keeps more, may include boilerplate</option>
+          </select>
+        </div>
+        <label class="checkbox-field" for="reimportToggle">
+          <input id="reimportToggle" type="checkbox">
+          <span>Also import the generated .md back into Eagle</span>
+        </label>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="itemsHeading">
+      <div class="panel-head">
+        <h2 id="itemsHeading">Selected SingleFile items</h2>
+        <button id="refreshBtn" type="button" class="btn btn-small">Refresh selection</button>
+      </div>
+      <p id="itemsSummary" class="hint">Select one or more .html items in Eagle, then refresh.</p>
+      <ul id="itemsList" class="items-list"></ul>
+    </section>
+
+    <section class="actions">
+      <div class="progress-wrap">
+        <div class="progress-track" aria-hidden="true">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+        <p id="progressLabel" class="hint">Idle.</p>
+      </div>
+      <div class="action-buttons">
+        <button id="cancelBtn" type="button" class="btn btn-danger" disabled>Cancel</button>
+        <button id="processBtn" type="button" class="btn btn-primary">Extract &amp; Export Markdown</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

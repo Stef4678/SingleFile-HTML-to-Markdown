@@ -1,0 +1,19 @@
+# Local tooling / OS
+.claude/
+.DS_Store
+Thumbs.db
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node (plugin runs inside Eagle's Electron; no deps to install)
+node_modules/
+
+# Test / scratch output — never commit personal archives or exports
+_test/
+_output/
+*.md.bak

@@ -1,0 +1,22 @@
+{
+  "id": "LOCALTRAFIMD1",
+  "version": "1.0.0",
+  "platform": "all",
+  "arch": "all",
+  "name": "SingleFile HTML to Markdown",
+  "logo": "/logo.png",
+  "keywords": ["singlefile", "markdown", "trafilatura", "article", "html", "python"],
+  "main": {
+    "devTools": true,
+    "url": "index.html",
+    "width": 840,
+    "height": 780,
+    "minWidth": 640,
+    "minHeight": 560,
+    "resizable": true,
+    "frame": true,
+    "backgroundColor": "#232326",
+    "multiple": false,
+    "runAfterInstall": false
+  }
+}
