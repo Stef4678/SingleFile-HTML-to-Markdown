@@ -9,6 +9,8 @@ Select one or more SingleFile-saved pages in Eagle, run the plugin, and get
 readable `.md` files — with the same filename as the input — that you can keep
 on disk and optionally re-import back into Eagle.
 
+![SingleFile HTML to Markdown plugin window](screenshots/screenshot1.png)
+
 ## Features
 
 - **Batch conversion** — process all currently selected `.html`/`.htm` items
