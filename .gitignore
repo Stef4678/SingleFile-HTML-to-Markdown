@@ -17,3 +17,6 @@ node_modules/
 _test/
 _output/
 *.md.bak
+
+# Release packages (attached to GitHub Releases, not committed)
+dist/
