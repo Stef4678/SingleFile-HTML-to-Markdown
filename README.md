@@ -127,3 +127,9 @@ Modes: `balanced`, `precision`, `recall`.
 ## License
 
 [MIT](https://github.com/Stef4678/SingleFile-HTML-to-Markdown/blob/main/LICENSE) Copyright (c) 2026 Kerekes Stefan
+
+## Third-party licenses
+
+This plugin uses [Trafilatura](https://github.com/adbar/trafilatura) (Apache License 2.0), installed separately via pip — not bundled with this plugin.
+
+Unofficial plugin. Not affiliated with Eagle, SingleFile, or Trafilatura. Names are used descriptively to indicate compatibility.
